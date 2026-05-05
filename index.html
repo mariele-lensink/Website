@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Personal scientific career website for Mariele Lensink: research, publications, teaching, talks, and contact."
+    >
+    <title>Mariele Lensink | Scientist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Mariele Lensink home">
+        <span class="brand-mark">ML</span>
+        <span>Mariele Lensink</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#metrics">Metrics</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" role="img" aria-label="Berthe Morisot painting Under the Orange Tree"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Mutation processes · simulation-based inference · genome evolution</p>
+          <h1 id="hero-title">Inferring mutational and selective processes from patterns of genetic variation.</h1>
+          <p class="hero-copy">
+            I develop simulation-based and statistical approaches for extracting biological signal from large genomic
+            datasets, with a focus on mutation processes, selection, and the molecular contexts that shape genetic variation.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button primary" href="#research">Explore research</a>
+            <a class="button secondary" href="https://scholar.google.com/citations?user=5KCHAPwAAAAJ&hl=en" rel="noreferrer" target="_blank">Google Scholar</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Current status">
+          <span class="panel-label">Current focus</span>
+          <strong>Mutation-rate heterogeneity, evolutionary inference, and quantitative genomics</strong>
+          <span>PhD candidate · UC Davis</span>
+        </aside>
+        <p class="hero-credit">
+          Hero image:
+          <a href="https://commons.wikimedia.org/wiki/File:Morisot_-_Under_the_Orange_Tree,_1889.png" rel="noreferrer" target="_blank"><em>Under the Orange Tree</em></a>,
+          Berthe Morisot, 1889, public domain.
+        </p>
+      </section>
+
+      <section class="intro section-wrap" aria-labelledby="intro-title">
+        <div>
+          <p class="section-kicker">About</p>
+          <h2 id="intro-title">Modeling biological signal from genomic data.</h2>
+        </div>
+        <div class="bio-block">
+          <img class="headshot" src="assets/headshot-website.png" alt="Headshot of Mariele Lensink">
+          <p>
+            My graduate work uses natural variation, forward genetic simulations, and approximate Bayesian computation to
+            infer evolutionary parameters from genomic data. I am especially interested in methods that separate mutation,
+            selection, demography, and regulatory context so that complex datasets can be turned into interpretable
+            biological insight.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-wrap split" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="section-kicker">Research</p>
+          <h2 id="research-title">Research questions</h2>
+          <p>
+            I build quantitative frameworks for asking when patterns of genetic variation reflect mutation processes,
+            selection, demographic history, or the regulatory state of the genome.
+          </p>
+        </div>
+        <div class="theme-grid">
+          <article class="theme-card">
+            <span>01</span>
+            <h3>Mutation Processes</h3>
+            <p>How do DNA repair, chromatin state, expression, and developmental context bias the mutations genomes receive?</p>
+          </article>
+          <article class="theme-card">
+            <span>02</span>
+            <h3>Evolutionary Inference</h3>
+            <p>How can simulation-based inference distinguish mutation-rate heterogeneity from selection and demography?</p>
+          </article>
+          <article class="theme-card">
+            <span>03</span>
+            <h3>Quantitative Genomics</h3>
+            <p>How can large genomic datasets reveal the biological mechanisms that shape variation across cells, tissues, and populations?</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="band" id="publications" aria-labelledby="publications-title">
+        <div class="section-wrap">
+          <div class="section-heading inline">
+            <div>
+              <p class="section-kicker">Publications</p>
+              <h2 id="publications-title">Selected work</h2>
+            </div>
+            <a class="text-link" href="https://scholar.google.com/citations?user=5KCHAPwAAAAJ&hl=en" rel="noreferrer" target="_blank">View full Google Scholar profile</a>
+          </div>
+          <div class="publication-list">
+            <article class="publication">
+              <p class="pub-year">First author · 2025</p>
+              <h3>Trans-regulatory loci in Arabidopsis shape natural variation of gene expression plasticity</h3>
+              <p>Lensink, Mariele; Bird, Kevin; Monroe, J Grey; Kliebenstein, Dan. <em>Genetics</em>.</p>
+            </article>
+            <article class="publication">
+              <p class="pub-year">Nature · 2022</p>
+              <h3>Mutation bias reflects natural selection in Arabidopsis thaliana</h3>
+              <p>Monroe, J Grey; Srikant, Thanvi; Carbonell-Bejerano, Pablo; Becker, Claude; Lensink, Mariele; and colleagues. <em>Nature</em>.</p>
+            </article>
+            <article class="publication">
+              <p class="pub-year">Annual Review · 2023</p>
+              <h3>Causes of Mutation Rate Variability in Plant Genomes</h3>
+              <p>Quiroz, Daniela; Lensink, Mariele; Kliebenstein, Daniel J.; Monroe, J Grey. <em>Annual Review of Plant Biology</em>.</p>
+            </article>
+          </div>
+          <div class="pipeline">
+            <h3>In the Pipeline</h3>
+            <ul>
+              <li><em>Mutation Rate Heterogeneity Shapes Population Level Genetic Variation</em></li>
+              <li><em>Delineating Mutation Bias and Selection during Plant Development</em></li>
+              <li><em>Development shapes mutation costs for tissue-specific genes in plants</em></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap metrics-section" id="metrics" aria-labelledby="metrics-title">
+        <div class="section-heading inline">
+          <div>
+            <p class="section-kicker">Metrics</p>
+            <h2 id="metrics-title">Research activity at a glance</h2>
+          </div>
+          <p>A compact snapshot of scholarly activity since beginning graduate training.</p>
+        </div>
+        <div class="metrics-grid" aria-label="Career metrics">
+          <article class="metric-card">
+            <strong>12</strong>
+            <span>publications and preprints</span>
+          </article>
+          <article class="metric-card">
+            <strong>11</strong>
+            <span>presentations and posters</span>
+          </article>
+          <article class="metric-card">
+            <strong>9</strong>
+            <span>awards and honors</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-wrap split" id="teaching" aria-labelledby="teaching-title">
+        <div class="section-heading">
+          <p class="section-kicker">Teaching & Mentorship</p>
+          <h2 id="teaching-title">Alongside my research, I have made science teaching and education a sustained focus of my graduate training.</h2>
+        </div>
+        <div class="teaching-grid">
+          <article class="teaching-card">
+            <span>FUSE</span>
+            <h3><a href="https://biology.ucdavis.edu/graduate/academic/certificates" rel="noreferrer" target="_blank">UC Davis FUSE Fellow</a></h3>
+            <p>Future Undergraduate Science Educators</p>
+          </article>
+          <article class="teaching-card">
+            <span>Undergraduate</span>
+            <h3><a href="https://catalog.ucdavis.edu/courses-subject-code/bis/" rel="noreferrer" target="_blank">BIS 101 · Genes and Gene Expression</a></h3>
+            <p>Teaching and lecture experience</p>
+          </article>
+          <article class="teaching-card">
+            <span>Graduate</span>
+            <h3><a href="https://catalog.ucdavis.edu/courses-subject-code/pls/" rel="noreferrer" target="_blank">PLS 206 · Applied Multivariate Modeling</a></h3>
+            <p>Teaching and lecture experience</p>
+          </article>
+          <article class="teaching-card">
+            <span>Undergraduate</span>
+            <h3><a href="https://catalog.ucdavis.edu/courses-subject-code/bit/" rel="noreferrer" target="_blank">BIT 171 · Ethics in Biotechnology</a></h3>
+            <p>Teaching and lecture experience</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-wrap timeline-section" aria-labelledby="talks-title">
+        <div class="section-heading">
+          <p class="section-kicker">Talks & Milestones</p>
+          <h2 id="talks-title">Academic timeline</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time>June 2026</time>
+            <span>Expected PhD graduation, Integrative Genetics and Genomics, UC Davis.</span>
+          </li>
+          <li>
+            <time>April 2026</time>
+            <span>Presented on Bayesian methods to infer mutation-rate heterogeneity in plant genomes at Mutations in Time and Space, Cambridge.</span>
+          </li>
+          <li>
+            <time>June 2025</time>
+            <span>Published first-author paper on trans-regulatory loci and gene expression plasticity in <em>Genetics</em>.</span>
+          </li>
+          <li>
+            <time>February 2025</time>
+            <span>Presented on trans-regulatory loci and gene expression plasticity at the Gordon Research Seminar in Lucca, Italy.</span>
+          </li>
+          <li>
+            <time>July 2024</time>
+            <span>Presented on mutation-rate heterogeneity in <em>Arabidopsis thaliana</em> at ICAR.</span>
+          </li>
+          <li>
+            <time>September 2022</time>
+            <span>Passed qualifying examination in the Integrative Genetics and Genomics Graduate Group.</span>
+          </li>
+          <li>
+            <time>January 2022</time>
+            <span>Published co-authored <em>Nature</em> paper, <em>Mutation bias reflects natural selection in Arabidopsis thaliana</em>.</span>
+          </li>
+          <li>
+            <time>September 2021</time>
+            <span>
+              Joined the
+              <a href="https://kliebensteinlab.ucdavis.edu/" rel="noreferrer" target="_blank">Kliebenstein Lab</a>
+              and
+              <a href="https://monroelab.org/people/" rel="noreferrer" target="_blank">Monroe Lab</a>
+              at UC Davis.
+            </span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-wrap contact-inner">
+          <div>
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-title">Let’s connect about research, collaboration, or science communication.</h2>
+          </div>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:melensink@ucdavis.edu">Email</a>
+            <a class="button secondary" href="https://scholar.google.com/citations?user=5KCHAPwAAAAJ&hl=en" rel="noreferrer" target="_blank">Scholar</a>
+            <a class="button secondary" href="https://github.com/mariele-lensink" rel="noreferrer" target="_blank">GitHub</a>
+            <a class="button secondary" href="assets/cv-lensink-may-2026.pdf" target="_blank">CV</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span data-year></span> Mariele Lensink</span>
+      <span class="art-credit">
+        Hero image:
+        <a href="https://commons.wikimedia.org/wiki/File:Morisot_-_Under_the_Orange_Tree,_1889.png" rel="noreferrer" target="_blank"><em>Under the Orange Tree</em></a>,
+        Berthe Morisot, 1889, public domain.
+      </span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
